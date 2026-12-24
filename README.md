@@ -7,4 +7,6 @@ TizenTube Cobalt for Android TV:
   recommend them to the signed-in account. Lists: [AiSList](https://github.com/Override92/AiSList),
   [Soul Over AI](https://github.com/xoundbyte/soul-over-ai) and others.
 
+`f.js` loads it if the early load failed.
+
 Generated file; not meant for other use.
